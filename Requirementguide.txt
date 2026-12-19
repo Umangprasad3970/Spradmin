@@ -1,0 +1,9 @@
+Requirements:
+Exact text extraction from the given pdf or image file.
+Do not miss a single line in the pdf or text
+Do not modify a single word in the file
+Do not mispelled a single word in the file
+File is uploaded and you just provide me the text file for the uploaded file
+Add a column where any changes is required in the prompt can be given to it
+API which is used in Antigravity text extraction is used  should to be used for better result.
+At last provide me final txt file
