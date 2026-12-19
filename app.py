@@ -250,7 +250,6 @@ async def download_txt_endpoint(payload: DownloadRequest) -> Response:
 if __name__ == "__main__":
     import uvicorn
 
-    default_host = "0.0.0.0" if os.getenv("RENDER") else "127.0.0.1"
-    host = os.getenv("HOST", default_host)
-    port = int(os.getenv("PORT", "5000"))
+    host = os.getenv("HOST", "0.0.0.0")
+    port = int(os.getenv("PORT", "10000"))
     uvicorn.run("app:app", host=host, port=port, reload=False)

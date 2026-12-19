@@ -26,7 +26,7 @@ DEFAULT_PER_CALL_TIMEOUT_SECONDS = 60.0  # Fast per-section timeout
 DEFAULT_MAX_TOTAL_SECONDS = 230.0  # Keep total extraction under 4 minutes (240s)
 PDF_RENDER_DPI = 175
 MAX_SECTIONS_AUTO = 10
-MAX_PARALLEL_WORKERS = int(os.getenv("MAX_PARALLEL_WORKERS") or ("6" if os.getenv("RENDER") else "12"))
+MAX_PARALLEL_WORKERS = int(os.getenv("MAX_PARALLEL_WORKERS") or "6")
 
 SUPPORTED_MIME_TYPES: dict[str, str] = {
     ".pdf": "application/pdf",
